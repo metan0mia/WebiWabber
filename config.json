@@ -1,0 +1,14 @@
+{
+  "ScreenWidth": 1920,
+  "ScreenHeight": 1080,
+  "GifButton": { "X": 1310, "Y": 967 },
+  "Favorites": { "X": 1153, "Y": 619 },
+  "FirstGif": { "X": 1132, "Y": 679 },
+  "DelayAfterGifMs": 600,
+  "DelayAfterFavoritesMs": 700,
+  "DelayBetweenClicksMs": 80,
+  "LoopDelayMs": 1800,
+  "TriggerKey": "F8",
+  "CaptureKey": "F9",
+  "LoopKey": "L"
+}

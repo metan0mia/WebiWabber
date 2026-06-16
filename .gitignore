@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.dll
+test-out.txt
